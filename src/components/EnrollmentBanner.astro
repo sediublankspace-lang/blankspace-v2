@@ -1,6 +1,5 @@
 ---
 // EnrollmentBanner — bloc compact de înscrieri, montat în Hero.astro
-// înlocuiește fostul Live Badge „Sesiunea de toamnă 2026 · Înscrierea este deschisă"
 // Modalul Design Interior se deschide prin event delegation existent în CourseModals.astro —
 // nu se adaugă niciun event listener nou.
 ---
@@ -31,7 +30,7 @@
     >
       <span class="enb__btn-content">
         <span class="enb__btn-title">Curs Design Interior</span>
-        <span class="enb__btn-date">17 octombrie 2026</span>
+        <span class="enb__btn-date">Începere: 14 noiembrie 2026</span>
       </span>
       <svg
         viewBox="0 0 16 16"
@@ -47,14 +46,14 @@
       </svg>
     </button>
 
-    <!-- Buton secundar: Curs GIS pe Facebook -->
+    <!-- Buton secundar: Curs Design Interior pe Facebook -->
     <a
-      href="https://www.facebook.com/sediu.BlankSpace/posts/pfbid02GvT2MqTozsAaYhuzdpzniTVyAKmGvvbSyHiHTo9T9FuBhv9iVC2GDpgHAEzbLkLRl"
+      href="https://fb.watch/v/6L6ntahHF/"
       target="_blank"
       rel="noopener noreferrer"
-      id="enb-btn-gis"
+      id="enb-btn-facebook"
       class="enb__btn enb__btn--secondary"
-      aria-label="Curs GIS, 24–25 octombrie 2026 – deschide postarea pe Facebook într-o filă nouă"
+      aria-label="Vezi postarea despre Cursul Design Interior pe Facebook, într-o filă nouă"
     >
       <!-- Icoană Facebook -->
       <svg
@@ -69,8 +68,8 @@
         />
       </svg>
       <span class="enb__btn-content">
-        <span class="enb__btn-title">Curs GIS</span>
-        <span class="enb__btn-date">24–25 octombrie 2026</span>
+        <span class="enb__btn-title">Curs Design Interior</span>
+        <span class="enb__btn-date">Vezi postarea pe Facebook</span>
       </span>
       <!-- Indicator extern discret -->
       <svg
@@ -166,7 +165,7 @@
     background: #B8A22A;
     color: #111111;
     box-shadow: 0 2px 10px rgba(184, 162, 42, 0.25);
-    flex: 1 1 auto;        /* poate fi puțin mai lat decât GIS */
+    flex: 1 1 auto;        /* poate fi puțin mai lat decât secundarul */
   }
 
   .enb__btn--primary:hover {
