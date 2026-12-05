@@ -72,7 +72,8 @@ import EnrollmentBanner from './EnrollmentBanner.astro';
           <picture>
             <source
               media="(min-width: 1024px)"
-              srcset="/images/home/hero-blankspace-desktop-1600x900.webp"
+              srcset="/images/home/hero-blankspace-desktop-1280x720.webp 1280w, /images/home/hero-blankspace-desktop-1600x900.webp 1600w"
+              sizes="calc((min(100vw, 80rem) - 8rem) * 1.185)"
               width="1600"
               height="900"
             />
@@ -84,6 +85,8 @@ import EnrollmentBanner from './EnrollmentBanner.astro';
             />
             <img
               src="/images/home/hero-blankspace-mobile-900x1200.webp"
+              srcset="/images/home/hero-blankspace-mobile-480x640.webp 480w, /images/home/hero-blankspace-mobile-720x960.webp 720w, /images/home/hero-blankspace-mobile-900x1200.webp 900w"
+              sizes="calc(100vw - 3rem)"
               alt="Spațiul BlankSpace din Brașov pentru cursuri, formare și activități practice"
               class="absolute inset-0 size-full object-cover"
               loading="eager"
@@ -122,7 +125,7 @@ import EnrollmentBanner from './EnrollmentBanner.astro';
       {/* Item 1: ICDL */}
       <div class="text-center max-w-[140px] sm:max-w-none">
         <div class="text-base font-bold tracking-tight" style="color: #B8A22A; font-family: 'Plus Jakarta Sans', sans-serif;">ICDL</div>
-        <div class="text-[11px] mt-1 leading-snug" style="color: #5A5A5A; font-family: 'Inter', sans-serif;">Centru de testare acreditat</div>
+        <div class="text-[11px] mt-1 leading-snug" style="color: #8A8A8A; font-family: 'Inter', sans-serif;">Centru de testare acreditat</div>
       </div>
 
       <div class="hidden sm:block h-10 w-px self-center" style="background: rgba(255,255,255,0.08);"></div>
@@ -130,7 +133,7 @@ import EnrollmentBanner from './EnrollmentBanner.astro';
       {/* Item 2: Formare autorizată */}
       <div class="text-center max-w-[180px] sm:max-w-none">
         <div class="text-base font-bold tracking-tight" style="color: #B8A22A; font-family: 'Plus Jakarta Sans', sans-serif;">Formare autorizată</div>
-        <div class="text-[11px] mt-1 leading-snug" style="color: #5A5A5A; font-family: 'Inter', sans-serif;">Program autorizat în sistemul național de formare profesională a adulților</div>
+        <div class="text-[11px] mt-1 leading-snug" style="color: #8A8A8A; font-family: 'Inter', sans-serif;">Program autorizat în sistemul național de formare profesională a adulților</div>
       </div>
 
       <div class="hidden sm:block h-10 w-px self-center" style="background: rgba(255,255,255,0.08);"></div>
@@ -138,7 +141,7 @@ import EnrollmentBanner from './EnrollmentBanner.astro';
       {/* Item 3: Studio 3D */}
       <div class="text-center max-w-[160px] sm:max-w-none">
         <div class="text-base font-bold tracking-tight" style="color: #B8A22A; font-family: 'Plus Jakarta Sans', sans-serif;">Studio 3D</div>
-        <div class="text-[11px] mt-1 leading-snug" style="color: #5A5A5A; font-family: 'Inter', sans-serif;">Scanare obiecte · Modelare · Imprimare</div>
+        <div class="text-[11px] mt-1 leading-snug" style="color: #8A8A8A; font-family: 'Inter', sans-serif;">Scanare obiecte · Modelare · Imprimare</div>
       </div>
 
     </div>
